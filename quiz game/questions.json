@@ -1,0 +1,58 @@
+{
+  "General Knowledge": [
+    {
+      "question": "Who is known as the Father of Computers?",
+      "options": [
+        "Isaac Newton",
+        "Charles Babbage",
+        "Albert Einstein",
+        "Michael Faraday"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the capital of Japan?",
+      "options": [
+        "Beijing",
+        "Seoul",
+        "Tokyo",
+        "Bangkok"
+      ],
+      "answer": 2
+    }
+  ],
+  "Science": [
+    {
+      "question": "What planet is known as the Red Planet?",
+      "options": [
+        "Earth",
+        "Mars",
+        "Venus",
+        "Jupiter"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What gas do plants absorb?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon Dioxide",
+        "Hydrogen"
+      ],
+      "answer": 2
+    }
+  ],
+  "Math": [
+    {
+      "question": "What is 12 * 8?",
+      "options": [
+        "96",
+        "88",
+        "108",
+        "86"
+      ],
+      "answer": 0
+    }
+  ]
+}
